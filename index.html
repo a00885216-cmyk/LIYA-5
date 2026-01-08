@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LIYA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="top-bar">
+    <span class="icon">⚡</span>
+    <h1>LIYA</h1>
+    <span class="icon">☰</span>
+  </header>
+
+  <!-- CAMERA / SCAN AREA -->
+  <section class="scan-area">
+    <div class="scan-meta">
+      <span>Binangonan, Rizal</span>
+      <span id="time">12/16/25 · 1:06 PM</span>
+    </div>
+
+    <div class="image-wrapper">
+      <video id="camera" autoplay playsinline></video>
+      <canvas id="overlay"></canvas>
+    </div>
+  </section>
+
+  <!-- RESULT CARD -->
+  <section class="result-card contaminated">
+    <h2>READY</h2>
+    <p class="subtitle">Press shutter to scan</p>
+    <!-- Background image will appear dynamically; old symptom div removed -->
+  </section>
+
+  <!-- CAMERA CONTROLS -->
+  <footer class="camera-bar">
+    <button class="shutter" id="shutter"></button>
+  </footer>
+
+  <!-- LEARN MORE -->
+  <div class="learn">
+    💡 Learn About HABs
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
